@@ -20,7 +20,8 @@
     "guides/memory-monitoring.md",
     "guides/data-storage.md",
     "guides/docker.md",
-    "guides/raspberry-pi.md"
+    "guides/raspberry-pi.md",
+    "guides/codespaces.md"
   ],
   "architecture": [
     "*"

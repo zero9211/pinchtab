@@ -26,7 +26,9 @@ Older Bun releases fail on the checked-in `dashboard/bun.lock` during clean inst
 
 ## Quick Start
 
-**Fastest way to get started:**
+**No local install?** Use [GitHub Codespaces](codespaces.md) — the devcontainer sets everything up automatically in your browser.
+
+**Local setup:**
 
 ```bash
 # 1. Clone
