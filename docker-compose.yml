@@ -23,5 +23,19 @@ services:
     mem_limit: 2g
     cpus: "2.0"
 
+  discord-chat-exporter:
+    image: tyrrrz/discordchatexporter:stable
+    container_name: discord-chat-exporter
+    profiles:
+      - dce
+    volumes:
+      - discord-exports:/out
+    environment:
+      # Pass your Discord token via environment variable or CLI arg:
+      # docker compose --profile dce run discord-chat-exporter export -t $DISCORD_TOKEN -c <channel-id>
+      DISCORD_TOKEN: ${DISCORD_TOKEN:-}
+    entrypoint: ["/app/DiscordChatExporter.Cli"]
+
 volumes:
   pinchtab-data:
+  discord-exports:
